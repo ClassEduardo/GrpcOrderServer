@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "xAiYASqDQXUGiX72AFKKLcq4OjAXbNDQrO6GNtOKaww=",
+  "Source": "GrpcOrderServer",
+  "BasePath": "_content/GrpcOrderServer",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}
